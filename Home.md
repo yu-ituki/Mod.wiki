@@ -10,6 +10,7 @@ https://github.com/Nexus-Mods/Vortex/wiki/MODDINGWIKI-Developers-General-Creatin
 
 NexusModにアップロードしたい場合は  
 https://github.com/Nexus-Mods/Vortex/wiki/LEGACY-General-Packaging-extensions  
+https://github.com/Nexus-Mods/Vortex/wiki/How-to-upload-an-extension-to-nexus  
 
 だいぶ長いので割愛。  
 ゲームによってModの導入方法が大きく異なるため、javascriptで割とガリガリ書く感じになる。  
