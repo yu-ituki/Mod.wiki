@@ -26,6 +26,7 @@ function main() の context.registerInstaller() で登録する感じ。
 5. ちゃんと動いてたらOK
 6. ちゃんと動いてなかったら3でManageした拡張機能をUnmanage
 7. Vortexを落とす
-8. 1に戻る
+8. 1に戻る  
+  
 と大変めんどくさい。  
 その場でリロードさせろよ。  
