@@ -32,3 +32,26 @@ function main() の context.registerInstaller() で登録する感じ。
 どうも各々の拡張機能のindex.jsはVortex起動時に全読込みされる作りのようで、  
 書き換えたら一度Vortexを落とす必要があるらしい。  
 その場でリロードさせろ。  
+
+ローカルでのテストが大変なのでこういうバッチを書いてシンボリックリンクでも張っておくと良い。  
+アナログよのう。  
+```
+@echo off
+setlocal
+
+:: 自身のディレクトリを取得.
+set "CURRENT_DIR=%~dp0"
+:: 自身のフォルダを取得.
+for %%I in (%~dp0.) do set "CURRENT_FOLDER=%%~nxI"
+
+
+:: Vortex の plugins ディレクトリ.
+set "VORTEX_PLUGINS=%AppData%\Vortex\plugins"
+
+:: シンボリックリンクの作成.
+mklink /D "%VORTEX_PLUGINS%\%CURRENT_FOLDER%" "%CURRENT_DIR%"
+
+echo プラグインを配置しました
+pause
+
+```
