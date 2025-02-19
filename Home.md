@@ -37,3 +37,11 @@ function main() の context.registerInstaller() で登録する感じ。
 ちなみにシンボリックリンクを張って開発しようとしたのだが、拡張機能はシンボリックリンクを認識しないようだ。  
 仕方ないのでコピーで凌いでいる。  
 舐めんな。  
+
+あとcontext.registerGame()のsetupとqueryModPathの順序がめちゃくちゃで、  
+queryModPath -> setup が走るらしい。  
+setupでパスを用意しようとするとqueryModPathのフォルダが無いと言われる。  
+これを解決するにはqueryPathでqueryModPathのフォルダを用意するしかない。  
+一応 queryPath -> queryModPath の順序は保証されているらしい。  
+ただqueryModPathはasyncには出来ないため、中であれこれするのはあまり考えないほうが良い。  
+流石にこれは馬鹿じゃねえのって思うわ、じゃあsetupってなんだよ。  
