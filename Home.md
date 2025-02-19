@@ -29,4 +29,6 @@ function main() の context.registerInstaller() で登録する感じ。
 8. 1に戻る  
   
 と大変めんどくさい。  
-その場でリロードさせろよ。  
+どうも各々の拡張機能のindex.jsはVortex起動時に全読込みされる作りのようで、  
+書き換えたら一度Vortexを落とす必要があるらしい。  
+その場でリロードさせろ。  
